@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS ariana_inspeccion_calidad;
+USE ariana_inspeccion_calidad;
+
+CREATE TABLE IF NOT EXISTS `ms-inspeccion-calidad` (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  description TEXT,
+  status VARCHAR(50) DEFAULT 'active',
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
